@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "",
+      "phone": "",
+      "email": "",
+      "password": "",
+      "company": "",
+      "agency": "",
+      "id": "6808"
+    },
+    {
+      "id": "a6c6"
+    },
+    {
+      "id": "4a9b",
+      "name": "vaddempudi Raja",
+      "phone": "8919453965",
+      "email": "vra7456@gmail.com",
+      "password": "1",
+      "company": "rrr",
+      "agency": "yes"
+    },
+    {
+      "id": "b2eb",
+      "name": "pawan",
+      "phone": "8919453965",
+      "email": "pawan@gamil.com",
+      "password": "12345",
+      "company": "rrr",
+      "agency": "yes"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
